@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OMAN MUSEUMS – متاحف عُمان</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F8F5EF;--sand:#E8DCC8;--gold:#C6A15B;--bur:#651D32;--br:#30251F;--card:#fff;--tx:#30251F;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1612;--sand:#2b211b;--card:#2a201a;--tx:#F8F5EF}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.8 'IBM Plex Sans Arabic',Inter,sans-serif}
+[dir=ltr] body,[dir=ltr] .en{font-family:Inter,sans-serif}
+h1,h2,h3,.logo,.en{font-family:'Playfair Display','IBM Plex Sans Arabic',serif}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:18px;padding:12px 5vw;padding-top:calc(12px + env(safe-area-inset-top,0px));color:#F8F5EF;transition:.3s}
+nav.solid{background:var(--bur);box-shadow:0 2px 14px #0005}
+.logo{font-weight:700;letter-spacing:.12em;color:var(--gold);margin-inline-end:auto}
+nav a.l{opacity:.85;padding:4px 2px;border-bottom:2px solid transparent}
+nav a.l.on{border-color:var(--gold);opacity:1}
+button{font:inherit;cursor:pointer}
+.lang{background:none;border:1px solid var(--gold);color:var(--gold);border-radius:20px;padding:2px 14px}
+.burger{display:none;background:none;border:0;color:#fff;font-size:26px}
+@media(max-width:800px){.burger{display:block}nav .links{display:none;position:absolute;top:100%;inset-inline:0;background:var(--bur);flex-direction:column;padding:10px 5vw}nav .links.open{display:flex}}
+.links{display:flex;gap:18px}
+.hero{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;color:#F8F5EF;overflow:hidden;background:radial-gradient(circle at 30% 20%,#8a2a45,#651D32 45%,#30251F)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:#30251F99}
+.hero .in{position:relative;z-index:2;padding:90px 6vw;max-width:900px}
+.hero h1{font-size:clamp(2.2rem,6vw,4.4rem);margin:.2em 0}.hero .sub{color:var(--gold);font-size:1.4rem}
+.hero p{opacity:.92}
+.btn{display:inline-block;border-radius:30px;padding:9px 24px;border:1px solid var(--gold);background:var(--gold);color:#30251F;font-weight:600;margin:6px}
+.btn.o{background:none;color:inherit}
+.scroll{margin:34px auto 0;width:24px;height:40px;border:2px solid var(--gold);border-radius:14px;position:relative}
+.scroll:after{content:"";position:absolute;top:7px;left:9px;width:4px;height:8px;background:var(--gold);border-radius:3px;animation:sc 1.6s infinite}
+@keyframes sc{50%{transform:translateY(12px);opacity:.2}}
+section{padding:80px 5vw}
+.wrap{max-width:1200px;margin:auto}
+.t{text-align:center;margin-bottom:34px}.t h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:0;color:var(--bur)}
+@media(prefers-color-scheme:dark){.t h2,.card h3{color:var(--gold)}}
+.t .en{opacity:.7}.t:after{content:"";display:block;width:70px;height:2px;background:var(--gold);margin:14px auto 0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:30px}
+.tools input{padding:8px 18px;border-radius:30px;border:1px solid var(--gold);background:var(--card);color:var(--tx);min-width:230px;font:inherit}
+.chip{border:1px solid var(--gold);background:none;color:inherit;border-radius:30px;padding:6px 16px}.chip.on{background:var(--bur);color:#fff}
+.grid{display:grid;gap:26px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 8px 26px #30251F22;display:flex;flex-direction:column;border:1px solid #C6A15B55;transition:.3s}
+.card:hover{transform:translateY(-4px)}
+.ph{position:relative;height:210px;overflow:hidden;background:linear-gradient(135deg,var(--bur),var(--br));display:grid;place-items:center;color:var(--gold);font:700 4rem 'Playfair Display'}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.6s}.card:hover .ph img{transform:scale(1.08)}
+.ph .n{position:absolute;top:10px;inset-inline-start:14px;font-size:1rem;background:var(--gold);color:#30251F;border-radius:20px;padding:0 12px;line-height:1.7;z-index:2}
+.cb{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card h3{margin:0;color:var(--bur);font-size:1.25rem}.card h4{margin:0 0 6px;font:400 .9rem 'Playfair Display';opacity:.7;direction:ltr;text-align:start}
+.loc{color:#8a6a2b;font-size:.9rem;margin:2px 0}.card p.d{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:6px 0 14px;font-size:.93rem;flex:1}
+.ac{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.ac .btn{margin:0;padding:6px 16px;font-size:.88rem}
+.pl{border:1px solid var(--bur);background:none;color:var(--bur);border-radius:30px;padding:6px 14px;font-size:.88rem;display:inline-flex;gap:6px;align-items:center}
+@media(prefers-color-scheme:dark){.pl{color:var(--gold);border-color:var(--gold)}}
+.pl.on{background:var(--bur);color:#fff}.pl.on i{animation:pu .8s infinite}@keyframes pu{50%{transform:scale(1.35)}}
+.big{background:var(--sand);border-radius:18px;padding:18px;margin:20px 0}
+.big .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bar{flex:1;min-width:140px;height:8px;background:#C6A15B55;border-radius:5px;overflow:hidden}.bar b{display:block;height:100%;width:0;background:var(--bur)}
+.st{font-size:.85rem;opacity:.8;margin-top:8px}
+.det{padding-top:100px;min-height:100vh}.det .hp{height:min(50vh,420px);border-radius:20px;margin:18px 0}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.gal button{height:130px;border:1px dashed var(--gold);border-radius:12px;background:var(--sand);color:inherit;position:relative;overflow:hidden;padding:0}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.info{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.info div{background:var(--card);border:1px solid #C6A15B55;border-radius:12px;padding:10px 16px}
+.lb{position:fixed;inset:0;background:#000d;z-index:50;display:none;place-items:center}.lb.on{display:grid}.lb img{max-width:88vw;max-height:80vh;border-radius:8px}.lb .ph2{color:#fff;padding:40px;border:1px dashed var(--gold)}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:34px}
+.reg{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.reg div{background:var(--card);border-radius:16px;padding:18px;border-top:3px solid var(--gold)}
+.reg a{display:block;padding:2px 0}.reg a:hover{color:var(--gold)}
+.ab{background:var(--sand)}.abg{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.abg div{background:var(--card);padding:22px;border-radius:16px;border-inline-start:4px solid var(--bur)}
+footer{background:var(--br);color:#E8DCC8;padding:50px 5vw 30px;text-align:center}footer .logo{font-size:1.4rem}
+footer .ln{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.info div{white-space:pre-line;overflow-wrap:anywhere}.bd{display:inline-block;border-radius:20px;padding:0 12px;font-size:.8rem;line-height:1.7;font-family:inherit;font-weight:600}.bd.ok{background:#2e7d4f;color:#fff}.bd.chk{background:#C6A15B;color:#30251F}.bd.cl{background:#a33;color:#fff}
+.note{font-size:.85rem;opacity:.75;text-align:center;margin-top:16px}
+</style>
+</head>
+<body>
+<nav id="nav"><a class="logo" href="#home">OMAN MUSEUMS</a>
+<div class="links" id="links"></div><button class="lang" id="lg"></button><button class="burger" id="bg" aria-label="menu">☰</button></nav>
+<main id="app"></main>
+<div class="lb" id="lb" role="dialog"><button id="lc" style="top:14px;inset-inline-end:20px" aria-label="close">✕</button><button id="lp" style="inset-inline-start:20px">‹</button><div id="li"></div><button id="ln" style="inset-inline-end:20px">›</button></div>
+<script>
+const AUDIO={}; /* MP3: AUDIO={1:"assets/audio/museum-01.mp3"} */
+const M=[
+["متحف بيت البرندة","Bait Al Baranda Museum","Muttrah, Muscat Governorate","مطرح، محافظة مسقط","muscat","يقع متحف بيت البرندة في ولاية مطرح بمحافظة مسقط، ويعرض تاريخ المدينة وتطورها عبر العصور. يضم مجموعة من المعروضات والصور والخرائط التي تسلط الضوء على الحياة الاجتماعية والثقافية والتاريخية في مطرح وسلطنة عُمان."],
+["متحف التاريخ الطبيعي","Natural History Museum","Muscat, Oman","مسقط، عُمان","muscat","يقدم متحف التاريخ الطبيعي رحلة لاستكشاف التنوع البيئي والطبيعي في سلطنة عُمان، من خلال عرض الحيوانات والنباتات والتكوينات الجيولوجية والحفريات. ويهدف إلى تعريف الزوار بالثروة الطبيعية والحياة البرية التي تتميز بها السلطنة."],
+["متحف أرض اللبان","Land of Frankincense Museum","Dhofar Governorate, Oman","محافظة ظفار، عُمان","dhofar","يقع متحف أرض اللبان في محافظة ظفار، ويعرّف الزوار بتاريخ تجارة اللبان وأهميتها الحضارية والاقتصادية في عُمان. كما يستعرض تاريخ الملاحة والتجارة البحرية والمواقع الأثرية المرتبطة بأرض اللبان المدرجة ضمن قائمة التراث العالمي لليونسكو."],
+["متحف قلعة صحار","Sohar Fort Museum","Sohar, Oman","صحار، عُمان","batinah","يقع متحف قلعة صحار داخل قلعة صحار التاريخية، ويستعرض تاريخ المدينة ومكانتها التجارية والحضارية عبر العصور. ويتيح للزوار التعرف على أبرز الأحداث التاريخية والآثار التي تعكس أهمية صحار في تاريخ سلطنة عُمان."],
+["متحف عُمان عبر الزمان","Oman Across Ages Museum","Manah, Al Dakhiliyah Governorate","منح، محافظة الداخلية","dakh","يقع المتحف في ولاية منح بمحافظة الداخلية، ويقدم رحلة تفاعلية شاملة عبر تاريخ عُمان، بدءًا من العصور القديمة وصولًا إلى النهضة العُمانية الحديثة. ويستخدم تقنيات العرض الحديثة والوسائط التفاعلية لتسليط الضوء على إنجازات عُمان وحضارتها ومستقبلها."],
+["المتحف الوطني","National Museum of Oman","Muscat, Oman","مسقط، عُمان","muscat","يقع المتحف الوطني في قلب مدينة مسقط، ويعد من أبرز المؤسسات الثقافية في السلطنة. يضم مجموعات متنوعة من المقتنيات الأثرية والتاريخية والفنية التي توثق التراث العُماني، وتبرز تاريخ الإنسان العُماني وحضارته عبر آلاف السنين."],
+["متحف نزوى","Nizwa Museum","Nizwa, Al Dakhiliyah Governorate","نزوى، محافظة الداخلية","dakh","يقع متحف نزوى في محافظة الداخلية، ويضم مجموعة من القاعات التي تعرض جوانب مختلفة من التراث العُماني. تشمل معروضاته الحرف التقليدية والفخاريات والمجوهرات والأدوات النحاسية والوثائق التاريخية، مما يمنح الزوار فرصة للتعرف على الحياة العُمانية قديمًا."],
+["متحف السيارات السلطانية","Royal Oman Automobile Museum","Oman","عُمان","","يختص متحف السيارات السلطانية بعرض مجموعة من السيارات التاريخية والكلاسيكية التي ارتبطت بتاريخ السلطنة، ويبرز تطور صناعة السيارات وتصاميمها عبر فترات زمنية مختلفة. ويقدم تجربة مميزة لعشاق السيارات والتاريخ."],
+["متحف بيت الزبير","Bait Al Zubair Museum","Old Muscat, Oman","مسقط القديمة، عُمان","muscat","يقع متحف بيت الزبير في مسقط القديمة، ويُعد من أبرز المتاحف الخاصة في سلطنة عُمان. يعرض مجموعة متنوعة من المقتنيات التراثية، مثل الأزياء العُمانية التقليدية والخناجر والأسلحة والحُلي والأدوات المنزلية، كما يعكس تفاصيل الحياة العُمانية الأصيلة والعمارة التقليدية."],
+["متحف قوات السلطان المسلحة","Sultan's Armed Forces Museum","Bait Al Falaj Fort, Muscat, Oman","قلعة بيت الفلج، مسقط، عُمان","muscat","يقع المتحف في قلعة بيت الفلج بمسقط، ويستعرض تاريخ القوات المسلحة العُمانية وتطورها عبر مختلف المراحل التاريخية. يضم مجموعة من الأسلحة والمعدات العسكرية والوثائق والصور التاريخية، التي توضح دور القوات المسلحة في حماية الوطن والمحافظة على أمنه."],
+["متحف بيت الصفاة","Bait Al Safah Museum","Al Hamra, Al Dakhiliyah Governorate","الحمراء، محافظة الداخلية","dakh","يقع متحف بيت الصفاة في ولاية الحمراء بمحافظة الداخلية، وهو منزل تراثي عُماني يحاكي نمط الحياة التقليدية في الماضي. يتيح للزوار التعرف على العادات اليومية والحرف اليدوية وطرق إعداد الطعام وصناعة القهوة، إلى جانب مشاهدة الأدوات المنزلية القديمة والتقاليد العُمانية الأصيلة."],
+["مركز عرض النفط والغاز","Oil and Gas Exhibition Centre","Muscat, Oman","مسقط، عُمان","muscat","يقدم مركز عرض النفط والغاز تجربة تعليمية تعرف الزوار بتاريخ قطاع الطاقة في سلطنة عُمان، بدءًا من تكوّن النفط والغاز واكتشافهما وصولًا إلى مراحل الاستخراج والإنتاج. كما يوضح أهمية هذا القطاع في دعم الاقتصاد العُماني والتطور الصناعي في البلاد."]
+].map((a,i)=>({id:i+1,ar:a[0],en:a[1],le:a[2],la:a[3],r:a[4],d:a[5],mp3:(AUDIO[i+1]||null)}));
+const GAL={6:["assets/museums/museum-06-1.jpg","assets/museums/museum-06-2.jpg","assets/museums/museum-06-3.jpg"],5:["assets/museums/museum-05-1.jpg","assets/museums/museum-05-2.jpg","assets/museums/museum-05-3.jpg","assets/museums/museum-05-4.jpg"],12:["assets/museums/museum-12-1.jpg","assets/museums/museum-12-2.jpg"],7:["assets/museums/museum-07-1.jpg"],10:["assets/museums/museum-10-1.jpg","assets/museums/museum-10-2.jpg"],11:["assets/museums/museum-11-1.jpg"],9:["assets/museums/museum-09-1.jpg","assets/museums/museum-09-2.jpg","assets/museums/museum-09-3.jpg"],1:["assets/museums/museum-01-1.jpg","assets/museums/museum-01-2.jpg","assets/museums/museum-01-3.jpg"],8:["assets/museums/museum-08-1.jpg"],2:["assets/museums/museum-02-1.jpg","assets/museums/museum-02-2.jpg","assets/museums/museum-02-3.jpg","assets/museums/museum-02-4.jpg"]};
+const HP="assets/video/oman-hero.jpg",HV="assets/video/oman-hero.mp4";
+const IMG={6:"assets/museums/museum-06.jpg",5:"assets/museums/museum-05.jpg",12:"assets/museums/museum-12.jpg",7:"assets/museums/museum-07.jpg",10:"assets/museums/museum-10.jpg",4:"assets/museums/museum-04.jpg",11:"assets/museums/museum-11.jpg",9:"assets/museums/museum-09.jpg",1:"assets/museums/museum-01.jpg",8:"assets/museums/museum-08.jpg",2:"assets/museums/museum-02.jpg",3:"assets/museums/museum-03.jpg"};
+const V={"1": {"s": "chk", "a": ["مطرح، محافظة مسقط", "Muttrah, Muscat Governorate"], "h": ["السبت – الخميس: 9:00 ص – 3:00 م", "Sat – Thu: 9:00 AM – 3:00 PM"], "p": "+968 24714262", "n": ["المواعيد مأخوذة من دليل سياحي غير رسمي، والأسعار غير مؤكدة.", "Hours are from an unofficial guide; ticket prices are unconfirmed."]}, "2": {"s": "cl", "a": ["الخوير، مسقط", "Al Khuwair, Muscat"], "p": "+968 92147596", "n": ["مغلق مؤقتًا منذ 1 يناير 2026 حتى إشعار آخر.", "Temporarily closed since 1 January 2026 until further notice."]}, "3": {"s": "chk", "a": ["منتزه البليد الأثري، صلالة، محافظة ظفار", "Al Baleed Archaeological Park, Salalah, Dhofar"], "h": ["9:00 ص – 7:00 م في معظم أيام الأسبوع\nالجمعة: 3:00 – 7:00 م", "9:00 AM – 7:00 PM most days\nFriday: 3:00 – 7:00 PM"], "p": "+968 23388300"}, "4": {"s": "chk", "a": ["قلعة صحار، ولاية صحار، محافظة شمال الباطنة", "Sohar Fort, Sohar, North Al Batinah"], "p": "+968 26842748", "n": ["توجد تقارير عن إغلاق قاعات المتحف وإعادة تطويرها؛ يُرجى التأكد من إمكانية الزيارة.", "There are reports of the museum halls closing for redevelopment; please confirm before visiting."]}, "5": {"s": "ok", "a": ["ولاية منح، محافظة الداخلية", "Manah, Al Dakhiliyah Governorate"], "h": ["الزيارة العامة: السبت – الجمعة 9:00 ص – 9:00 م\nقاعات العرض: السبت – الخميس 9:00 ص – 5:00 م، الجمعة 1:30 – 7:00 م", "General: Sat – Fri 9:00 AM – 9:00 PM\nExhibition halls: Sat – Thu 9:00 AM – 5:00 PM, Fri 1:30 – 7:00 PM"], "t": ["العُمانيون ومواطنو دول الخليج: 1 ر.ع\nالمقيمون: 2 ر.ع\nالسياح: 5 ر.ع", "Omanis & GCC nationals: OMR 1\nResidents: OMR 2\nTourists: OMR 5"], "p": "+968 25222050"}, "6": {"s": "ok", "a": ["شارع السعيدية، مقابل قصر العلم، مسقط", "Al Saidiya Street, opposite Al Alam Palace, Muscat"], "h": ["السبت – الجمعة: 10:00 ص – 6:00 م\nآخر دخول لشباك التذاكر: 5:30 م", "Sat – Fri: 10:00 AM – 6:00 PM\nLast ticket entry: 5:30 PM"], "t": ["العُمانيون ومواطنو دول الخليج: 1 ر.ع\nالمقيمون: 2 ر.ع\nالسياح: 5 ر.ع", "Omanis & GCC nationals: OMR 1\nResidents: OMR 2\nTourists: OMR 5"], "p": "+968 22081500"}, "7": {"s": "ok", "a": ["حارة العقر، ولاية نزوى، محافظة الداخلية", "Harat Al Aqr, Nizwa, Al Dakhiliyah"], "h": ["السبت – الخميس: 8:00 ص – 10:00 م\nالجمعة: 2:00 – 10:00 م", "Sat – Thu: 8:00 AM – 10:00 PM\nFri: 2:00 – 10:00 PM"], "t": ["العُمانيون: 1 ر.ع\nالأجانب: 2 ر.ع\nالأطفال دون 10 سنوات: مجانًا", "Omanis: OMR 1\nForeigners: OMR 2\nChildren under 10: free"], "p": "+968 97766779"}, "8": {"s": "ok", "a": ["قصر البركة، ولاية السيب، مسقط. الوصول عبر بوابة الصافنات بالمعبيلة الشمالية ثم حافلات مخصصة", "Al Barakah Palace, Seeb, Muscat. Access via Al Safnat Gate, Mabela North, then dedicated buses"], "h": ["الأحد والثلاثاء والخميس: 9:00 – 11:00 ص و11:30 ص – 1:30 م\nمغلق: الاثنين والأربعاء والجمعة والسبت", "Sun, Tue, Thu: 9:00 – 11:00 AM and 11:30 AM – 1:30 PM\nClosed: Mon, Wed, Fri, Sat"], "t": ["العُمانيون ومواطنو الخليج: 5 ر.ع\nالمقيمون والسياح: 15 ر.ع", "Omanis & GCC nationals: OMR 5\nResidents & tourists: OMR 15"], "p": "+968 98198056 · +968 24464126", "n": ["الحجز المسبق مطلوب، والزيارة بفترات زمنية محددة.", "Advance booking is required; visits are in timed slots."]}, "9": {"s": "ok", "a": ["شارع السعيدية، مسقط القديمة", "Al Saidiya Street, Old Muscat"], "h": ["السبت – الخميس: 9:30 ص – 6:00 م", "Sat – Thu: 9:30 AM – 6:00 PM"], "t": ["العُمانيون ومواطنو الخليج: 1 ر.ع\nالأجانب: 3 ر.ع\nالأطفال دون 12 سنة: مجانًا", "Omanis & GCC nationals: OMR 1\nForeigners: OMR 3\nChildren under 12: free"], "p": "+968 22084700", "m": "museum@baitalzubair.com"}, "10": {"s": "cl", "a": ["قلعة بيت الفلج، شارع المجمع، مسقط", "Bait Al Falaj Fort, Al Majma Street, Muscat"], "p": "+968 24312655", "n": ["تظهر بيانات حديثة بأنه مغلق مؤقتًا؛ يُرجى التواصل مع المتحف قبل الزيارة.", "Recent data indicates it is temporarily closed; please contact the museum before visiting."]}, "11": {"s": "ok", "a": ["ولاية الحمراء، محافظة الداخلية", "Al Hamra, Al Dakhiliyah Governorate"], "h": ["السبت – الجمعة: 9:00 ص – 5:30 م", "Sat – Fri: 9:00 AM – 5:30 PM"], "t": ["العُمانيون: 3 ر.ع\nالأجانب: 3 ر.ع\nالأطفال 10 سنوات فما دون: 1 ر.ع", "Omanis: OMR 3\nForeigners: OMR 3\nChildren 10 and under: OMR 1"], "p": "+968 99010373 · +968 96036949", "m": "rdsfaalabri@gmail.com"}, "12": {"s": "ok", "a": ["عالم المعرفة، شارع سيح المالح، القرم، مسقط (قرب البوابة رقم 2 لشركة تنمية نفط عُمان)", "Knowledge World, Seih Al Malih Street, Qurum, Muscat (near PDO Gate 2)"], "h": ["الأحد – الخميس: 8:00 ص – 3:00 م\nمغلق في الإجازات الرسمية", "Sun – Thu: 8:00 AM – 3:00 PM\nClosed on official holidays"], "p": "+968 24677834", "n": ["لم يُنشر سعر دخول في الصفحة الرسمية. الرقم مأخوذ من دليل Lonely Planet ولم يُؤكَّد في صفحة PDO.", "No entry price is published on the official page. The phone number is from Lonely Planet and is unconfirmed on PDO's page."]}};
+const R={muscat:["مسقط","Muscat"],dhofar:["ظفار","Dhofar"],dakh:["الداخلية","Al Dakhiliyah"],batinah:["الباطنة","Al Batinah"]};
+const T={ar:{home:"الرئيسية",mus:"المتاحف",exp:"استكشف عُمان",ab:"عن عُمان",ct:"تواصل",h1:"اكتشف إرث عُمان",sub:"رحلة عبر التاريخ والثقافة والتراث العُماني",hd:"اكتشف اثني عشر متحفًا مميزًا تحكي قصص التاريخ والحضارة والتراث العُماني، وتأخذك في رحلة عبر الزمن.",b1:"استكشف المتاحف",b2:"اكتشف تراث عُمان",st:"استكشف متاحف سلطنة عُمان",ss:"كل متحف يروي حكاية... اكتشف تاريخ عُمان وتراثها وثقافتها من خلال اثني عشر متحفًا مميزًا.",sr:"ابحث عن متحف بالاسم",all:"الكل",more:"اكتشف المزيد",lis:"استمع إلى نبذة المتحف",pa:"إيقاف مؤقت",rs:"متابعة",stp:"إيقاف",idle:"جاهز للاستماع",playing:"جارٍ التشغيل",paused:"متوقف مؤقتًا",nov:"لا يتوفر صوت عربي في هذا المتصفح. جرّب Chrome أو Edge أو Safari، أو أضف ملفات MP3.",back:"العودة إلى المتاحف",gal:"معرض الصور",vi:"معلومات الزائر",ph:"سيتم إضافتها لاحقًا",hrs:"ساعات الزيارة",tk:"التذاكر",adr:"العنوان",tel:"الهاتف",mt:"اكتشف المتاحف في مختلف محافظات عُمان",mn:"سيتم عرض المواقع على الخريطة عند توفر إحداثيات موثّقة. حاليًا المتاحف مصنفة حسب المحافظة.",un:"الموقع غير محدد",at:"عُمان... حضارة تحكيها الأجيال",abi:[["التراث التاريخي","تاريخ عريق تحفظه المتاحف والمواقع."],["العمارة التقليدية","قلاع وبيوت تراثية تحكي حياة الماضي."],["الحرف والفنون","حرف يدوية وأزياء وحُلي عُمانية أصيلة."],["التاريخ البحري","الملاحة والتجارة البحرية في ذاكرة عُمان."],["الهوية الثقافية","عادات وتقاليد تتوارثها الأجيال."],["صون التراث","متاحف تحفظ الإرث للأجيال القادمة."]],ft:"نحتفي بتاريخ سلطنة عُمان وثقافتها وتراثها العريق.",soc:"وسائل التواصل: قريبًا",em:"البريد الإلكتروني: قريبًا",cp:"© 2026 OMAN MUSEUMS. جميع الحقوق محفوظة.",lg:"English",sok:"بيانات مؤكدة",schk:"بحاجة إلى تأكيد",scl:"مغلق مؤقتًا",mail:"البريد الإلكتروني",nt:"ملاحظة",clm:"لا تُعرض مواعيد الزيارة والتذاكر حتى تأكيد إعادة الافتتاح.",dis:"يُرجى تأكيد هذه البيانات مع المتحف قبل الزيارة.",none:"لا توجد نتائج"},
+en:{home:"Home",mus:"Museums",exp:"Explore Oman",ab:"About",ct:"Contact",h1:"Discover the Heritage of Oman",sub:"رحلة عبر التاريخ والثقافة والتراث العُماني",hd:"Explore twelve remarkable museums that preserve the stories, traditions, and cultural identity of the Sultanate of Oman.",b1:"Explore Museums",b2:"Discover Oman's Heritage",st:"Explore Oman's Museums",ss:"Every museum tells a story. Discover the history, heritage, and culture of Oman through twelve unique destinations.",sr:"Search museums by name",all:"All",more:"Discover More",lis:"Listen to Description",pa:"Pause Audio",rs:"Resume",stp:"Stop",idle:"Ready to play",playing:"Playing",paused:"Paused",nov:"No Arabic voice is available in this browser. Try Chrome, Edge or Safari, or add MP3 files.",back:"Back to Museums",gal:"Gallery",vi:"Visitor Information",ph:"To be added",hrs:"Opening hours",tk:"Tickets",adr:"Address",tel:"Phone",mt:"Explore Museums Across Oman",mn:"Markers will appear once verified coordinates are available. For now, museums are grouped by governorate.",un:"Location not specified",at:"Oman... A Heritage Passed Through Generations",abi:[["Historical heritage","A long history preserved by museums and sites."],["Traditional architecture","Forts and heritage houses that tell of the past."],["Arts and crafts","Authentic Omani crafts, dress and jewellery."],["Maritime history","Navigation and sea trade in Oman's memory."],["Cultural identity","Customs and traditions passed down by generations."],["Heritage preservation","Museums safeguarding the legacy for the future."]],ft:"Celebrating the history, culture, and heritage of the Sultanate of Oman.",soc:"Social media: coming soon",em:"Email: coming soon",cp:"© 2026 OMAN MUSEUMS. All rights reserved.",lg:"العربية",sok:"Confirmed",schk:"Needs confirmation",scl:"Temporarily closed",mail:"Email",nt:"Note",clm:"Visiting hours and tickets are not shown until reopening is confirmed.",dis:"Please confirm these details with the museum before visiting.",none:"No results"}};
+let lang="ar",q="",f="all",A={id:0,st:"idle",off:0,idx:0,u:null,vol:1,au:null};
+const $=s=>document.querySelector(s),t=k=>T[lang][k],pad=n=>String(n).padStart(2,"0");
+const fm=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+pad(s%60)};
+const est=m=>m.d.length/12;
+function player(m,big){const on=A.id==m.id&&A.st=="playing",ps=A.id==m.id&&A.st=="paused";
+const lab=on?t("pa"):ps?t("rs"):t("lis");
+const b=`<button class="pl ${on?"on":""}" data-act="play" data-id="${m.id}" aria-label="${lab}"><i>🔊</i><span>${lab}</span></button>`;
+if(!big)return b;
+return `<div class="big" data-p="${m.id}"><div class="row">${b}<button class="pl" data-act="stop" data-id="${m.id}">■ ${t("stp")}</button><div class="bar"><b></b></div><span class="tm">0:00 / ${fm(est(m))}</span><label>🔉 <input type="range" min="0" max="1" step=".1" value="${A.vol}" data-act="vol" aria-label="volume"></label></div><div class="st">${A.id==m.id?t(A.st):t("idle")}</div></div>`}
+function card(m){return `<article class="card"><div class="ph">${pad(m.id)}<img loading="lazy" src="${IMG[m.id]||"assets/museums/museum-"+pad(m.id)+".jpg"}" alt="${m[lang]}" onerror="this.remove()"><span class="n">${pad(m.id)}</span></div><div class="cb"><h3>${m.ar}</h3><h4>${m.en}</h4><div class="loc">📍 ${lang=="ar"?m.la:m.le}${V[m.id].s=="cl"?` <span class="bd cl">${t("scl")}</span>`:""}</div><p class="d">${m.d}</p><div class="ac"><a class="btn" href="#museum-${m.id}">${t("more")}</a>${player(m)}</div></div></article>`}
+function grid(){const l=M.filter(m=>(f=="all"||m.r==f)&&(m.ar+m.en).toLowerCase().includes(q.toLowerCase()));
+$("#gr").innerHTML=l.map(card).join("")||`<p class="t">${t("none")}</p>`}
+function home(){const ab=t("abi").map(a=>`<div><h3>${a[0]}</h3><p>${a[1]}</p></div>`).join("");
+const chips=["all",...Object.keys(R)].map(k=>`<button class="chip ${f==k?"on":""}" data-act="f" data-k="${k}">${k=="all"?t("all"):R[k][lang=="ar"?0:1]}</button>`).join("");
+const reg=Object.keys(R).map(k=>`<div><h3>${R[k][lang=="ar"?0:1]}</h3>${M.filter(m=>m.r==k).map(m=>`<a href="#museum-${m.id}">${pad(m.id)} · ${m[lang]}</a>`).join("")}</div>`).join("")+`<div><h3>${t("un")}</h3>${M.filter(m=>!m.r).map(m=>`<a href="#museum-${m.id}">${pad(m.id)} · ${m[lang]}</a>`).join("")}</div>`;
+return `<header class="hero" id="home"><video autoplay muted loop playsinline preload="auto" aria-hidden="true" poster="${HP}" onerror="this.remove()"></video><div class="in"><h1>${t("h1")}</h1><div class="sub">${t("sub")}</div><p>${t("hd")}</p><a class="btn" href="#" data-go="museums">${t("b1")}</a><a class="btn o" href="#" data-go="about">${t("b2")}</a><div class="scroll"></div></div></header>
+<section id="museums"><div class="wrap"><div class="t"><h2>${t("st")}</h2><p>${t("ss")}</p></div><div class="tools"><input id="sr" type="search" placeholder="${t("sr")}" value="${q}">${chips}</div><div class="grid" id="gr"></div></div></section>
+<section id="explore" class="ab"><div class="wrap"><div class="t"><h2>${t("mt")}</h2></div><div class="reg">${reg}</div><p class="note">${t("mn")}</p></div></section>
+<section id="about"><div class="wrap"><div class="t"><h2>${t("at")}</h2></div><div class="abg">${ab}</div></div></section>`}
+function info(m){const v=V[m.id],i=lang=="ar"?0:1,cl=v.s=="cl",row=(k,x)=>`<div><b>${t(k)}</b><br>${x||t("ph")}</div>`;
+return `<p><span class="bd ${v.s}">${t("s"+v.s)}</span> ${cl?t("clm"):v.s=="chk"?t("dis"):""}</p><div class="info">`+row("adr",v.a[i])+(cl?"":row("hrs",v.h&&v.h[i])+row("tk",v.t&&v.t[i]))+row("tel",v.p&&`<span dir="ltr">${v.p}</span>`)+(v.m?row("mail",`<span dir="ltr">${v.m}</span>`):"")+(v.n?row("nt",v.n[i]):"")+`</div>`}
+function detail(m){const gl=GAL[m.id]||[1,2,3].map(i=>"assets/museums/museum-"+pad(m.id)+"-"+i+".jpg"),g=gl.map((s,k)=>{const i=k+1;return `<button data-act="lb" data-i="${i}" aria-label="${t("gal")} ${i}">${i}<img loading="lazy" src="${s}" onerror="this.remove()" alt=""></button>`}).join("");
+return `<section class="det"><div class="wrap"><a class="btn o" style="color:inherit" href="#home">← ${t("back")}</a><div class="ph hp">${pad(m.id)}<img src="${IMG[m.id]||"assets/museums/museum-"+pad(m.id)+".jpg"}" alt="${m[lang]}" onerror="this.remove()"></div><h1 style="color:var(--bur);margin:0">${m.ar}</h1><h2 class="en" style="margin:0;font-weight:400;opacity:.7;direction:ltr;text-align:start">${m.en}</h2><p class="loc">📍 ${lang=="ar"?m.la:m.le}</p><p style="font-size:1.1rem;max-width:850px">${m.d}</p>${player(m,1)}<h3>${t("gal")}</h3><div class="gal">${g}</div><h3>${t("vi")}</h3>${info(m)}</div></section>`}
+function foot(){return `<footer id="contact"><div class="logo">OMAN MUSEUMS</div><p>${t("ft")}</p><div class="ln"><a href="#home">${t("home")}</a><a href="#" data-go="museums">${t("mus")}</a><a href="#" data-go="explore">${t("exp")}</a><a href="#" data-go="about">${t("ab")}</a></div><p>${t("soc")} · ${t("em")}</p><small>${t("cp")}</small></footer>`}
+function route(keep){const h=location.hash,m=h.match(/^#museum-(\d+)$/);const mm=m&&M[m[1]-1];
+if(!keep&&A.st!="idle")stop();
+$("#app").innerHTML=(mm?detail(mm):home())+foot();if(!mm)grid();const hv=document.querySelector(".hero video");if(hv){hv.muted=true;hv.src=HV;hv.play().catch(()=>{})}
+$("#links").innerHTML=[["home","home"],["museums","mus"],["explore","exp"],["about","ab"],["contact","ct"]].map(a=>`<a class="l" href="#" data-go="${a[0]}">${t(a[1])}</a>`).join("");
+$("#lg").textContent=t("lg");document.documentElement.lang=lang;document.documentElement.dir=lang=="ar"?"rtl":"ltr";document.title=lang=="ar"?"OMAN MUSEUMS – متاحف عُمان":"OMAN MUSEUMS";
+if(!keep)scrollTo(0,0);nav()}
+function nav(){const n=$("#nav");n.classList.toggle("solid",scrollY>60||/museum-/.test(location.hash));
+let cur="home";["museums","explore","about","contact"].forEach(i=>{const e=document.getElementById(i);if(e&&e.getBoundingClientRect().top<140)cur=i});
+document.querySelectorAll("#links a").forEach(a=>a.classList.toggle("on",a.dataset.go==cur))}
+/* audio */
+function voice(){return(speechSynthesis.getVoices()||[]).find(v=>/^ar/i.test(v.lang))}
+function ui(){document.querySelectorAll(".card").length&&0;
+document.querySelectorAll('[data-act="play"]').forEach(b=>{const id=+b.dataset.id,on=A.id==id&&A.st=="playing",ps=A.id==id&&A.st=="paused",lab=on?t("pa"):ps?t("rs"):t("lis");b.classList.toggle("on",on);b.querySelector("span").textContent=lab});
+const p=document.querySelector(".big");if(p){const id=+p.dataset.p,m=M[id-1],me=A.id==id,pr=me?Math.min(1,(A.off+A.idx)/m.d.length):0;
+p.querySelector(".bar b").style.width=pr*100+"%";p.querySelector(".tm").textContent=fm(pr*est(m))+" / "+fm(est(m));
+p.querySelector(".st").textContent=me?(A.err||t(A.st)):t("idle")}}
+function stop(){A.err="";if(A.au){A.au.pause();A.au=null}if(window.speechSynthesis){A.u&&(A.u.onend=A.u.onerror=null);speechSynthesis.cancel()}A.st="idle";A.id=0;A.off=A.idx=0;A.u=null;ui()}
+function speak(m,from){if(!window.speechSynthesis||!voice()){A.id=m.id;A.st="idle";A.err=t("nov");ui();if(!document.querySelector(".big"))alert(t("nov"));return}
+speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(m.d.slice(from));u.lang="ar-SA";u.voice=voice();u.rate=.9;u.volume=A.vol;
+u.onboundary=e=>{A.idx=e.charIndex;ui()};u.onend=()=>{if(A.u==u){A.st="idle";A.off=A.idx=0;ui()}};u.onerror=e=>{if(e.error!="canceled"&&e.error!="interrupted"){A.st="idle";ui()}};
+A.u=u;A.id=m.id;A.off=from;A.idx=0;A.st="playing";A.err="";speechSynthesis.speak(u);ui()}
+function play(id){const m=M[id-1];
+if(A.id==id&&A.st=="playing"){A.au?A.au.pause():speechSynthesis.pause();A.st="paused";return ui()}
+if(A.id==id&&A.st=="paused"){A.au?A.au.play():speechSynthesis.resume();A.st="playing";return ui()}
+stop();A.err="";
+if(m.mp3){const a=new Audio(m.mp3);a.volume=A.vol;a.onended=stop;a.onerror=()=>{A.au=null;speak(m,0)};a.ontimeupdate=()=>{A.off=0;A.idx=m.d.length*(a.currentTime/(a.duration||1));ui()};A.au=a;A.id=id;A.st="playing";a.play();ui()}else speak(m,0)}
+if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{};
+/* lightbox */
+let lbI=1;function lb(i){const id=+location.hash.split("-")[1],gl=GAL[id]||[1,2,3].map(i=>"assets/museums/museum-"+pad(id)+"-"+i+".jpg"),n=gl.length;lbI=((i-1+n)%n)+1;$("#li").innerHTML=`<img src="${gl[lbI-1]}" alt="" onerror="this.outerHTML='<div class=ph2>${t("ph")}</div>'">`;$("#lb").classList.add("on")}
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){e.preventDefault();if(location.hash!="#home"&&location.hash)location.hash="#home";setTimeout(()=>{const el=document.getElementById(g.dataset.go);el&&el.scrollIntoView({behavior:"smooth"});$("#links").classList.remove("open")},location.hash.includes("museum")?60:0)}
+const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
+if(a=="play")play(+b.dataset.id);if(a=="stop")stop();if(a=="f"){f=b.dataset.k;route(1);document.getElementById("museums").scrollIntoView()}
+if(a=="lb")lb(+b.dataset.i)});
+document.addEventListener("input",e=>{if(e.target.id=="sr"){q=e.target.value;grid()}if(e.target.dataset.act=="vol"){A.vol=+e.target.value;if(A.au)A.au.volume=A.vol;else if(A.st=="playing"){speak(M[A.id-1],A.off+A.idx)}}});
+$("#lg").onclick=()=>{lang=lang=="ar"?"en":"ar";route(1)};$("#bg").onclick=()=>$("#links").classList.toggle("open");
+$("#lc").onclick=()=>$("#lb").classList.remove("on");$("#lp").onclick=()=>lb(lbI-1);$("#ln").onclick=()=>lb(lbI+1);
+document.addEventListener("keydown",e=>{if(!$("#lb").classList.contains("on"))return;if(e.key=="Escape")$("#lb").classList.remove("on");if(e.key=="ArrowRight")lb(lbI+(lang=="ar"?-1:1));if(e.key=="ArrowLeft")lb(lbI+(lang=="ar"?1:-1))});
+addEventListener("scroll",nav,{passive:true});addEventListener("hashchange",()=>route());addEventListener("beforeunload",()=>window.speechSynthesis&&speechSynthesis.cancel());
+route();
+</script>
+</body>
+</html>
